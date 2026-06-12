@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Dental Sonrisa Málaga</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">Sonrisa Málaga</a>
+        <nav class="nav-links">
+          <a href="#home">Inicio</a>
+          <a href="#services">Servicios</a>
+          <a href="#about">Sobre nosotros</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Clínica Dental</span>
+            <h1>Sonríe con confianza en Málaga</h1>
+            <p>
+              Atención dental profesional, personalizada y segura para toda la
+              familia.
+            </p>
+            <a class="button button-primary" href="#contact">Reservar cita</a>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-card">
+              <h2>Cuida tu sonrisa</h2>
+              <p>
+                Expertos en odontología moderna con ambiente cercano y
+                resultados visibles.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container section-header">
+          <span class="section-label">Servicios</span>
+          <h2>Nuestros tratamientos dentales</h2>
+        </div>
+        <div class="container cards-grid">
+          <article class="service-card">
+            <h3>Limpieza dental</h3>
+            <p>
+              Eliminamos placa y sarro para prevenir caries y enfermedades de
+              las encías.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Ortodoncia</h3>
+            <p>
+              Soluciones estéticas y funcionales para alinear tu sonrisa con
+              aparatos modernos.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Blanqueamiento</h3>
+            <p>Tratamientos seguros para devolver luminosidad a tu sonrisa.</p>
+          </article>
+          <article class="service-card">
+            <h3>Implantes</h3>
+            <p>
+              Recupera función y estética dental con prótesis fijas y
+              personalizadas.
+            </p>
+          </article>
+          <article class="service-card">
+            <h3>Urgencias dentales</h3>
+            <p>
+              Atención rápida y eficaz cuando más lo necesitas, con horarios
+              flexibles.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container about-grid">
+          <div>
+            <span class="section-label">Sobre nosotros</span>
+            <h2>Tu clínica dental de referencia en Málaga</h2>
+            <p>
+              Clínica Dental Sonrisa Málaga combina tecnología puntera con un
+              trato cercano. Nuestro equipo de profesionales está preparado para
+              ofrecer tratamientos personalizados orientados a tu bienestar y
+              salud bucodental.
+            </p>
+          </div>
+          <div class="about-cards">
+            <div class="about-card">
+              <h3>Profesionales expertos</h3>
+              <p>
+                Más de 10 años atendiendo pacientes con calidad y
+                responsabilidad.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Tratamientos integrales</h3>
+              <p>Desde prevención hasta estética dental en un solo lugar.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container section-header">
+          <span class="section-label">Contacto</span>
+          <h2>Estamos listos para atenderte</h2>
+        </div>
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <div class="info-block">
+              <h3>Dirección</h3>
+              <p>Calle Falsa 123, Centro, Málaga</p>
+            </div>
+            <div class="info-block">
+              <h3>Teléfono</h3>
+              <p>+34 600 123 456</p>
+            </div>
+            <div class="info-block">
+              <h3>Email</h3>
+              <p>hola@sonrisamalaga.com</p>
+            </div>
+            <div class="info-block">
+              <h3>Horario</h3>
+              <p>Lun - Vie: 09:00 - 19:00</p>
+            </div>
+            <div class="map-block">
+              <h3>Ubicación</h3>
+              <div class="map-placeholder">Mapa de la clínica</div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Nombre completo</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                maxlength="100"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="phone">Teléfono</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                maxlength="30"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                maxlength="150"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                name="message"
+                maxlength="2000"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <div class="form-group hidden">
+              <label for="company">Company</label>
+              <input
+                type="text"
+                id="company"
+                name="company"
+                autocomplete="off"
+              />
+            </div>
+            <div class="form-group checkbox-group">
+              <label>
+                <input type="checkbox" id="privacy" name="privacy" required />
+                Acepto la política de privacidad.
+              </label>
+            </div>
+            <button
+              class="button button-secondary"
+              type="submit"
+              id="submit-button"
+            >
+              Enviar mensaje
+            </button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Clínica Dental Sonrisa Málaga © 2026</p>
+        <p>Diseño profesional para negocios locales.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
